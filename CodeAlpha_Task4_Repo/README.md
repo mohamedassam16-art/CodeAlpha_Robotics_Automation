@@ -272,9 +272,8 @@ This proposal builds on the author's **ATmega32 Automated Conveyor Belt Sorting 
 CodeAlpha Robotics & Automation Intern | ID: CA/DF1/440462
 
 - LinkedIn: `<add your LinkedIn profile link>`
-- GitHub: `<add your GitHub profile link>`
+- GitHub: `<[add your GitHub profile link](https://github.com/mohamedassam16-art/CodeAlpha_Robotics_Automation)>`
 
-License: `<choose a license, for example MIT>`
 
 ---
 
